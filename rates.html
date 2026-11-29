@@ -193,8 +193,29 @@
     <div class="bg-forest/5 border border-forest/20 rounded-xl p-6">
       <h3 class="font-semibold text-forestDeep mb-3 text-sm">Still want to use your benefits?</h3>
       <p class="text-sm text-ink/70 leading-relaxed mb-3">If you have a PPO plan, you may be able to submit a superbill — an itemized receipt — directly to your insurer for out-of-network reimbursement. Many clients recover 50–80% of session costs this way. I provide superbills upon request.</p>
-      <p class="text-sm text-ink/70 leading-relaxed mb-3">To check your benefits, call the member services number on the back of your card and ask: <span class="italic">"Do I have out-of-network mental health benefits? What is my deductible and reimbursement rate for outpatient psychotherapy?"</span></p>
-      <p class="text-sm text-ink/70 leading-relaxed">HSA and FSA funds are also fully applicable to therapy. I can provide documentation for reimbursement on request.</p>
+      <p class="text-sm text-ink/70 leading-relaxed mb-5">HSA and FSA funds are also fully applicable to therapy. I can provide documentation for reimbursement on request.</p>
+
+      <!-- Reimbursify OON Benefits Check -->
+      <div class="bg-white border border-forest/20 rounded-xl p-5">
+        <p class="text-xs font-bold tracking-widest uppercase text-forest mb-1">Check Your Benefits</p>
+        <p class="text-sm text-forestDeep font-semibold mb-1">Find out instantly if your plan covers out-of-network therapy.</p>
+        <p class="text-xs text-ink/60 mb-4">Enter your insurance information below to verify your out-of-network eligibility and estimated reimbursement — no phone calls needed.</p>
+        <div class="ReimbursifyWidget"
+          title="Reimbursify"
+          id="div-ffw-1506023749912"
+          offset-bottom-pixels="100"
+          offset-right-pixels="50"
+          style="z-index:100"
+          filefast-qikcode="HFIGU963A"
+          verifast-qikcode="1I0B2H9J6D"
+          button-background-color="#064e3b"
+          button-change-color="#022c22"
+          button-font-color="#FFFFFF"
+          widget-embed="true"
+          filefast-header-image-url="https://bit.ly/3dDOSpv"
+          verifast-header-image-url="https://bit.ly/3kbViSI">
+        </div>
+      </div>
     </div>
   </section>
 
@@ -278,5 +299,8 @@
   }
 </script>
 
+<script src="https://code.jquery.com/jquery-3.6.0.js"></script>
+<script src="https://code.jquery.com/ui/1.13.2/jquery-ui.js"></script>
+<script type="text/javascript" src="https://reimbursify.com/ffweb/fvw.js"></script>
 </body>
 </html>
