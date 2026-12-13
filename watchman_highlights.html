@@ -151,7 +151,7 @@
             text-transform: uppercase;
             text-align: center;
             line-height: 1.15;
-            letter-spacing: 0.01em;
+            letter-spacing: 0.04em;
             flex-shrink: 0;
         }
 
@@ -170,19 +170,23 @@
             line-height: 1.5;
             flex: 1;
             overflow: hidden;
+            text-align: center;
         }
         .card-body p           { margin-bottom: 0.52em; }
         .card-body p:last-child { margin-bottom: 0; }
         .card-body b           { color: var(--navy); font-weight: 700; }
-        .card-body .bullet     { display: block; margin-bottom: 0.26em; }
+        .card-body .bullet     { display: block; margin-bottom: 0.26em; text-align: center; }
         .card-body .scripture  {
             font-style: italic;
             color: #2a3f5c;
-            border-left: 3px solid var(--gold);
-            padding-left: 0.6em;
-            margin: 0.45em 0;
+            border-left: none;
+            border-top: 2px solid var(--gold);
+            border-bottom: 2px solid var(--gold);
+            padding: 0.4em 0.3em;
+            margin: 0.45em auto;
             font-size: 0.93em;
             line-height: 1.45;
+            text-align: center;
         }
         .card-body .cta {
             display: block;
@@ -200,6 +204,7 @@
             color: #666;
             font-style: italic;
             padding-top: 0.4em;
+            text-align: center;
         }
         .card-body .big-quote {
             font-size: 1.12em;
@@ -207,6 +212,7 @@
             color: var(--navy);
             line-height: 1.38;
             margin-bottom: 0.5em;
+            text-align: center;
         }
         .card-body .gold { color: var(--gold); font-weight: 700; }
 
@@ -218,6 +224,7 @@
             border-top: 1px solid #e0d8c8;
             display: flex;
             align-items: center;
+            justify-content: center;
             gap: 5%;
         }
         .card-footer-dot {
@@ -234,7 +241,7 @@
             font-weight: 800;
             letter-spacing: 0.04em;
         }
-        .card-footer-text { display: flex; flex-direction: column; gap: 0.08em; }
+        .card-footer-text { display: flex; flex-direction: column; gap: 0.08em; align-items: flex-start; }
         .card-footer-name { font-size: 0.67em; font-weight: 700; color: var(--navy); }
         .card-footer-url  { font-size: 0.59em; color: #2a6e7e; font-weight: 500; }
 
