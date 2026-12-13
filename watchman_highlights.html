@@ -141,6 +141,15 @@
             padding: 4% 6%;
             display: flex;
             flex-direction: column;
+            justify-content: space-between;
+            overflow: hidden;
+        }
+
+        .card-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
             overflow: hidden;
         }
 
@@ -168,7 +177,6 @@
             font-size: 0.77em;
             color: var(--text-dark);
             line-height: 1.5;
-            flex: 1;
             overflow: hidden;
             text-align: center;
         }
@@ -716,9 +724,11 @@ function renderCards() {
               <div class="card-bg"><div class="bg-left"></div><div class="bg-right"></div></div>
               <div class="card-accent"></div>
               <div class="card-inner">
-                <div class="card-title">${s.title}</div>
-                <div class="card-rule"></div>
-                <div class="card-body">${s.body}</div>
+                <div class="card-content">
+                  <div class="card-title">${s.title}</div>
+                  <div class="card-rule"></div>
+                  <div class="card-body">${s.body}</div>
+                </div>
                 <div class="card-footer">
                   <div class="card-footer-dot"><span>WC</span></div>
                   <div class="card-footer-text">
